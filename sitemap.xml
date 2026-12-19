@@ -1,51 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://expressplumbersaratoga.com/about/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/baking-soda-vinegar-drain-cleaning-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbersaratoga.com/baking-soda-vinegar-drain-cleaning-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbersaratoga.com/blog/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/burst-pipe-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/commercial-plumbing/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbersaratoga.com/burst-pipe-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/burst-2-d5fbc269a1.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/burst-1-75b8facddb.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/commercial-plumbing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/commercial-2-ff075eacf7.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/commercial-1-3f946a580d.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbersaratoga.com/contact/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/double-vanity-plumbing-rough-in-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/drain-cleaning/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/faucet-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/garbage-disposal-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/gas-water-heater-dip-tube-replacement-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/how-hard-is-it-to-install-a-tankless-water-heater-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/how-to-flush-a-water-heater-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/how-to-install-a-toilet-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/how-to-use-a-plumbing-snake-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/hydro-jetting/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbersaratoga.com/double-vanity-plumbing-rough-in-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/drain-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/faucet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/faucet-1-8f349350a7.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/garbage-disposal-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/disposal-1-adaaebfac3.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/gas-water-heater-dip-tube-replacement-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/how-hard-is-it-to-install-a-tankless-water-heater-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/tankless-3-03f10267e1.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/how-to-flush-a-water-heater-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/sediment-x1-ccaa116597.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/how-to-install-a-toilet-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/toilet-3-1918d1b23d.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/how-to-use-a-plumbing-snake-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/hydro-jetting/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/hydro-2-d83cfc4b36.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbersaratoga.com/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/leak-detection/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/leaky-faucet-repair-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/plumber-blue-hills-saratoga/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/plumber-golden-triangle-saratoga/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/plumber-los-gatos/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/plumber-campbell/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/plumber-quito-saratoga/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/plumber-saratoga-woods/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/plumbing-fixture-installation-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/plumbing-installation/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbersaratoga.com/leak-detection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/leaky-faucet-repair-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/plumber-blue-hills-saratoga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/relief-x1-5a00a621d2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/plumber-golden-triangle-saratoga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/plumber-los-gatos/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/plumber-campbell/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/plumber-quito-saratoga/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/plumber-saratoga-woods/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/meter-x1-e864f4cf36.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/plumbing-fixture-installation-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/hose-1-6ce194e94e.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/plumbing-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/shower-1-47b3f40a05.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbersaratoga.com/privacy/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/rain-water-filtration-system-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/repiping/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbersaratoga.com/rain-water-filtration-system-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/filter-1-d20f85264b.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/repiping/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbersaratoga.com/service-areas/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://expressplumbersaratoga.com/services/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/sewer-inspection/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/sewer-line-cleaning/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/sewer-line-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/slab-leak-repair-cost-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/slab-leak-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/tankless-water-heater-installation-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/tankless-water-heater-pros-and-cons-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/tankless-water-heater/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbersaratoga.com/sewer-inspection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/sewer-line-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/drain-x4-6690749bf2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/sewer-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/sewer-1-c933a20843.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/slab-leak-repair-cost-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/slab-leak-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/tankless-water-heater-installation-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/tankless-3-03f10267e1.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/tankless-water-heater-pros-and-cons-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/tankless-3-03f10267e1.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/tankless-water-heater/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/tankless-1-dae7fccfd2.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/tankless-3-03f10267e1.webp</image:loc></image:image></url>
   <url><loc>https://expressplumbersaratoga.com/terms/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/toilet-flange-on-tile-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/toilet-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/water-heater-expansion-tank-saratoga-ca/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/water-heater-installation/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/water-heater-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/water-heater-replacement/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://expressplumbersaratoga.com/water-softener-filtration/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://expressplumbersaratoga.com/toilet-flange-on-tile-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/toilet-3-1918d1b23d.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/toilet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/toilet-3-1918d1b23d.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/toilet-2-22c8e77ec6.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/water-heater-expansion-tank-saratoga-ca/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/water-heater-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/tankless-3-03f10267e1.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/water-heater-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/water-heater-replacement/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/sediment-x1-ccaa116597.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumbersaratoga.com/water-softener-filtration/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/softener-3-e2c6e47b9c.webp</image:loc></image:image><image:image><image:loc>https://expressplumbersaratoga.com/assets/images/editorial/filter-1-d20f85264b.webp</image:loc></image:image></url>
 </urlset>
